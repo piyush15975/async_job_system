@@ -1,0 +1,4 @@
+2026-04-09
+- Updated README.md to remove Live Demo URL section.
+- Removed Docker-specific setup references from README.md (prerequisites, docker-compose command, and docker-compose.yml mention in folder structure).
+- Fully rewrote README.md with a cleaner structure, accurate non-Docker setup steps, environment variable guide, updated architecture overview, and improved API/project documentation.
